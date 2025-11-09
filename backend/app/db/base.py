@@ -1,0 +1,10 @@
+"""SQLAlchemy base metadata."""
+from __future__ import annotations
+
+from sqlalchemy.orm import DeclarativeBase
+
+
+class Base(DeclarativeBase):
+    """Declarative base class for SQLAlchemy models."""
+
+    pass
